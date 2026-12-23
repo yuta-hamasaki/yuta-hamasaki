@@ -11,7 +11,7 @@ Skills:
 [![My Skills](https://skillicons.dev/icons?i=git,firebase,supabase,prisma,postgres,mongodb&theme=light)](https://github.com/yuta-hamasaki) 
 
 - 🌎 Language: English | 日本語 
-- 🌱 I’m currently learning Web development in Cornerstone International Community College of Canada 🇨🇦
+- 🌱 I learned Web development in Cornerstone International Community College of Canada 🇨🇦
 - ⚡ Fun fact: I have done so many type of martial arts like MMA, Wrestling, Brazilian Jujitsu and Judo.
 - 📫 How to reach me: [My Portfolio](https://yutahamasaki.com)
 
